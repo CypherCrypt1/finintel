@@ -353,3 +353,9 @@ date,asset,horizon,macro,fundamental,technical,combined,label,price
 2026-12-14,BTC,short,-37,77,-74.0,-27,Moderately bearish,47290.06
 2026-12-14,BTC,medium,-29,66,-63,-6,Neutral,47290.06
 2026-12-14,BTC,long,-16,67,-52.0,16,Neutral,47290.06
+2026-12-15,XAU,short,-49,8,-60.0,-40,Moderately bearish,3717.5
+2026-12-15,XAU,medium,-46,8,-74,-36,Moderately bearish,3717.5
+2026-12-15,XAU,long,-41,8,-88.0,-26,Moderately bearish,3717.5
+2026-12-15,BTC,short,-38,73,-80.0,-31,Moderately bearish,44810.06
+2026-12-15,BTC,medium,-30,60,-67,-10,Neutral,44810.06
+2026-12-15,BTC,long,-16,58,-54.0,12,Neutral,44810.06
